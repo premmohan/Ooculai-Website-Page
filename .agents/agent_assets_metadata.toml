@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "AknWjWOtRX7HUksVtjGjG"
+uri = "file://artifacts/oocul-ai/public/app-icon.png"
+type = "image"
+title = "OoculAI app icon"
+
+[[generated]]
+id = "Xh5czb7RFjrYC_NzMkjhA"
+uri = "file://artifacts/oocul-ai/public/hero-bg.png"
+type = "image"
+title = "abstract eye iris macro art"
+
+[[generated]]
+id = "pBofxdlLf98rRo-R_dyZg"
+uri = "file://artifacts/oocul-ai/public/doctor-scan.png"
+type = "image"
+title = "doctor using smartphone for eye scan"

@@ -1,0 +1,91 @@
+Oocul AI sale pitch
+OoculAI™
+AI-Powered Eye Disease Detection
+
+
+App Icon
+￼
+Early detection satisfies. Late detection devastates.
+Your eyes deserve more than guesswork. OoculAI™ brings the power of artificial intelligence to eye health screening — right from your smartphone.
+
+Two Powerful Scan Modes. One Mission.
+📱 Smart Camera Scan No expensive equipment? No problem. Simply capture your eye using your phone's camera — front or back. OoculAI™'s AI engine analyzes the image in seconds to detect signs of Normal or Cataract conditions. A built-in positioning guide ensures every capture is optimized for maximum accuracy.
+🏥 Fundus Image Analysis For clinical-grade screening, upload retinal fundus images directly into the app. OoculAI™'s deep learning model identifies Normal, Cataract, and Glaucoma — three of the leading causes of preventable blindness worldwide.
+
+Why OoculAI™?
+👁️ AI That Sees What You Can't Powered by trained deep learning models, OoculAI™ detects early-stage eye conditions that are often invisible to the naked eye — before symptoms even appear.
+👨‍⚕️ Complete Patient Management Add patients, track their scan history, and monitor eye health over time — all in one place. Every scan is linked to a patient profile for easy reference.
+📊 Instant Results with Confidence Scores No waiting. No ambiguity. Get real-time results with AI confidence percentages, severity levels, and detailed notes — within seconds of scanning.
+📄 Professional PDF Reports Generate clean, shareable medical-grade PDF reports for every scan. Share directly with ophthalmologists, clinics, or patients via any platform.
+📸 Smart Capture Guide Our intelligent positioning guide shows users exactly how to angle and position their eye for the most accurate results. Better input = better diagnosis.
+🔒 Offline & Private No cloud. No sign-in. No data leaves your device. Every scan, every patient record, every report stays locally on your phone — 100% private.
+
+Features at a Glance
+• Camera Eye Scan — Detects Normal & Cataract • Fundus Image Upload — Detects Normal, Cataract & Glaucoma • Patient Profiles — Add, manage & track patients • Scan History — View past scans with full details • AI Confidence Score — Percentage-based result accuracy • PDF Reports — Generate & share professional reports • Smart Eye Guide — Reference image + positioning tips • Offline First — No internet required for scanning • Privacy Focused — All data stored locally on device
+
+Built For
+🏥 Ophthalmologists & Eye Clinics — Quick preliminary screening tool 👨‍⚕️ General Practitioners — First-line eye health assessment 🏘️ Rural Health Workers — Accessible screening where specialists aren't available 🎓 Medical Students & Researchers — Learning and study companion 👨‍👩‍👧‍👦 Families & Individuals — Personal eye health monitoring at home
+
+The Numbers That Matter
+🌍 2.2 billion people globally have vision impairment 🔴 50% of blindness cases are preventable with early detection ⏱️ 10 seconds — that's all OoculAI™ needs to screen an eye 📱 1 phone — that's all the equipment you need
+
+How It Works
+Step 1 → Select or add a patient Step 2 → Choose: Camera Scan or Upload Fundus Step 3 → Capture or upload the eye image Step 4 → AI analyzes and delivers results instantly Step 5 → Save scan, generate PDF, share with doctor
+
+One App. Two Models. Three Diseases. Zero Excuses.
+OoculAI™ doesn't replace your doctor — it empowers you to reach one sooner. Early screening saves sight. And now, it fits in your pocket.
+
+OoculAI™ — See the future of eye care. Before it's too late.
+
+Legal Disclaimer
+OoculAI™ is a trademark. All rights reserved.
+This application is intended for preliminary screening purposes only and does not constitute medical diagnosis. OoculAI™ is not a substitute for professional medical advice, examination, or treatment. Always consult a qualified ophthalmologist or healthcare provider for accurate diagnosis and treatment decisions. The developers of OoculAI™ shall not be held liable for any medical decisions made based on the app's results.
+
+Developed by Prem Mohan
+© 2025 OoculAI™ by Prem Mohan. All rights reserved.
+ 
+ 
+OoculAI – App Description and
+Interface Screenshots
+App Name: OoculAI
+Author / Applicant: Prem Mohan
+Type of Work: Computer Software / AI-enabled Mobile Application
+Technologies Used: Flutter, Dart, Python, Machine Learning Integration
+Year of Creation: 2026
+Status: Unpublished
+Description:
+OoculAI is an AI-enabled mobile software system developed for offline eye disease screening and
+preliminary assessment. The application includes patient management, scan workflow support,
+image capture interface, cornea preview workflow, results handling, history management, and PDF
+report generation. The software integrates machine learning support for eye image analysis while
+maintaining a structured and practical mobile workflow.
+Core Functional Modules:
+• Application startup and navigation
+• Onboarding and dashboard workflow
+• Patient registration and record management
+• Scan workflow support
+• Result and report workflow
+• History and record tracking
+• PDF generation and preview support
+• AI-assisted screening integration
+Purpose of this document:
+This document provides a short description of the OoculAI software and representative interface
+screenshots to support identification of the work submitted for copyright registration.Screenshot 1 – Splash Screen
+Caption:
+Splash screen of OoculAI displaying the software branding and the tagline “Offline Eye Disease
+Detection.”Screenshot 2 – Welcome /
+Onboarding Screen
+Caption:
+Welcome and onboarding interface of OoculAI presenting key features such as offline detection,
+patient management, and PDF report generation.Screenshot 3 – Dashboard Overview
+Caption:
+Main dashboard of OoculAI showing the eye screening module, summary cards, and the primary
+workflow layout.Screenshot 4 – Dashboard Quick
+Actions
+Caption:
+Dashboard quick actions interface of OoculAI displaying shortcuts for scan initiation, patient
+management, history, and reports.
+￼
+￼
+
+￼
